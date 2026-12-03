@@ -9,18 +9,10 @@ Canned goods?
 
 ## Mod Data
 
-| Key       | Value    |
-| --------- |----------|
-| namespace | `canned` |
-| slug      | `canned` |
-
-## Loaders
-
-- Bedrock
-- Data Pack
-- Fabric
-- Forge
-- NeoForge
+| Key       | Value         |
+| --------- |---------------|
+| namespace | `lpsm_canned` |
+| slug      | `canned`      |
 
 ## LINKS
 
