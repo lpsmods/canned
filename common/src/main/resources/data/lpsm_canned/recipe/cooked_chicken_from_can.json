@@ -1,0 +1,10 @@
+{
+  "type": "lpsm_canned:can_opener",
+  "ingredient": {
+    "item": "lpsm_canned:cooked_chicken_can"
+  },
+  "result": {
+    "id": "minecraft:cooked_chicken",
+    "count": 8
+  }
+}

@@ -20,7 +20,7 @@ public class ModCreativeTabs {
     public static void bootstrap() {}
 
     static {
-        MAIN = RegistryEntry.creativeModeTab(ModUtils.makeId("cans"), builder -> {
+        MAIN = RegistryEntry.creativeModeTab(ModUtils.makeId("lpsm_canned"), builder -> {
             builder.icon(() -> {return new ItemStack(ModBlocks.CAN.get());});
             builder.title(Component.translatable("itemGroup."+Constants.MOD_ID));
             builder.displayItems((CreativeModeTab.ItemDisplayParameters params, CreativeModeTab.Output out) -> {

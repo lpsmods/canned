@@ -1,0 +1,10 @@
+{
+  "type": "lpsm_canned:can_opener",
+  "ingredient": {
+    "item": "lpsm_canned:cooked_salmon_can"
+  },
+  "result": {
+    "id": "minecraft:cooked_salmon",
+    "count": 8
+  }
+}

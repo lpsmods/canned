@@ -1,0 +1,6 @@
+{
+	"parent": "lpsm_canned:block/template_four_can",
+	"textures": {
+		"texture": "lpsm_canned:block/melon_can"
+	}
+}

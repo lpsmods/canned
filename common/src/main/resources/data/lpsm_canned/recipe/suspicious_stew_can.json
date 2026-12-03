@@ -1,0 +1,36 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "group": "lpsm_canned:cans",
+    "ingredients": [
+        {
+            "item": "lpsm_canned:can"
+        },
+        {
+            "item": "minecraft:suspicious_stew"
+        },
+        {
+            "item": "minecraft:suspicious_stew"
+        },
+        {
+            "item": "minecraft:suspicious_stew"
+        },
+        {
+            "item": "minecraft:suspicious_stew"
+        },
+        {
+            "item": "minecraft:suspicious_stew"
+        },
+        {
+            "item": "minecraft:suspicious_stew"
+        },
+        {
+            "item": "minecraft:suspicious_stew"
+        },
+        {
+            "item": "minecraft:suspicious_stew"
+        }
+    ],
+    "result": {
+        "id": "lpsm_canned:suspicious_stew_can"
+    }
+}

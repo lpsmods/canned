@@ -1,0 +1,36 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "group": "lpsm_canned:cans",
+    "ingredients": [
+        {
+            "item": "lpsm_canned:can"
+        },
+        {
+            "item": "minecraft:pumpkin_pie"
+        },
+        {
+            "item": "minecraft:pumpkin_pie"
+        },
+        {
+            "item": "minecraft:pumpkin_pie"
+        },
+        {
+            "item": "minecraft:pumpkin_pie"
+        },
+        {
+            "item": "minecraft:pumpkin_pie"
+        },
+        {
+            "item": "minecraft:pumpkin_pie"
+        },
+        {
+            "item": "minecraft:pumpkin_pie"
+        },
+        {
+            "item": "minecraft:pumpkin_pie"
+        }
+    ],
+    "result": {
+        "id": "lpsm_canned:pumpkin_pie_can"
+    }
+}

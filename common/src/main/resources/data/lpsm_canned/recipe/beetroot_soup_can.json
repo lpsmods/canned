@@ -1,0 +1,36 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "group": "lpsm_canned:cans",
+    "ingredients": [
+        {
+            "item": "lpsm_canned:can"
+        },
+        {
+            "item": "minecraft:beetroot_soup"
+        },
+        {
+            "item": "minecraft:beetroot_soup"
+        },
+        {
+            "item": "minecraft:beetroot_soup"
+        },
+        {
+            "item": "minecraft:beetroot_soup"
+        },
+        {
+            "item": "minecraft:beetroot_soup"
+        },
+        {
+            "item": "minecraft:beetroot_soup"
+        },
+        {
+            "item": "minecraft:beetroot_soup"
+        },
+        {
+            "item": "minecraft:beetroot_soup"
+        }
+    ],
+    "result": {
+        "id": "lpsm_canned:beetroot_soup_can"
+    }
+}

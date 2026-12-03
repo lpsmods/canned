@@ -1,0 +1,10 @@
+{
+  "type": "lpsm_canned:can_opener",
+  "ingredient": {
+    "item": "lpsm_canned:pufferfish_can"
+  },
+  "result": {
+    "id": "minecraft:pufferfish",
+    "count": 8
+  }
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "lpsm_canned:block/template_seven_can",
+	"textures": {
+		"texture": "lpsm_canned:block/cooked_salmon_can"
+	}
+}

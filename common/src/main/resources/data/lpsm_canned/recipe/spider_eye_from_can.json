@@ -1,0 +1,10 @@
+{
+  "type": "lpsm_canned:can_opener",
+  "ingredient": {
+    "item": "lpsm_canned:spider_eye_can"
+  },
+  "result": {
+    "id": "minecraft:spider_eye",
+    "count": 8
+  }
+}

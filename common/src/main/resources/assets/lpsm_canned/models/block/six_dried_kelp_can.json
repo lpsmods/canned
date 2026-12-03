@@ -1,0 +1,6 @@
+{
+	"parent": "lpsm_canned:block/template_six_can",
+	"textures": {
+		"texture": "lpsm_canned:block/dried_kelp_can"
+	}
+}

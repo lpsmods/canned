@@ -1,0 +1,10 @@
+{
+  "type": "lpsm_canned:can_opener",
+  "ingredient": {
+    "item": "lpsm_canned:melon_can"
+  },
+  "result": {
+    "id": "minecraft:melon_slice",
+    "count": 8
+  }
+}

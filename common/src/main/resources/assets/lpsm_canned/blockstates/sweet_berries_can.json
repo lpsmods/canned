@@ -1,0 +1,140 @@
+{
+    "variants": {
+      "cans=1": [
+        {
+          "model": "lpsm_canned:block/one_sweet_berries_can"
+        },
+        {
+          "model": "lpsm_canned:block/one_sweet_berries_can",
+          "y": 90
+        },
+        {
+          "model": "lpsm_canned:block/one_sweet_berries_can",
+          "y": 180
+        },
+        {
+          "model": "lpsm_canned:block/one_sweet_berries_can",
+          "y": 270
+        }
+      ],
+      "cans=2": [
+        {
+          "model": "lpsm_canned:block/two_sweet_berries_can"
+        },
+        {
+          "model": "lpsm_canned:block/two_sweet_berries_can",
+          "y": 90
+        },
+        {
+          "model": "lpsm_canned:block/two_sweet_berries_can",
+          "y": 180
+        },
+        {
+          "model": "lpsm_canned:block/two_sweet_berries_can",
+          "y": 270
+        }
+      ],
+      "cans=3": [
+        {
+          "model": "lpsm_canned:block/three_sweet_berries_can"
+        },
+        {
+          "model": "lpsm_canned:block/three_sweet_berries_can",
+          "y": 90
+        },
+        {
+          "model": "lpsm_canned:block/three_sweet_berries_can",
+          "y": 180
+        },
+        {
+          "model": "lpsm_canned:block/three_sweet_berries_can",
+          "y": 270
+        }
+      ],
+      "cans=4": [
+        {
+          "model": "lpsm_canned:block/four_sweet_berries_can"
+        },
+        {
+          "model": "lpsm_canned:block/four_sweet_berries_can",
+          "y": 90
+        },
+        {
+          "model": "lpsm_canned:block/four_sweet_berries_can",
+          "y": 180
+        },
+        {
+          "model": "lpsm_canned:block/four_sweet_berries_can",
+          "y": 270
+        }
+      ],
+      "cans=5": [
+        {
+          "model": "lpsm_canned:block/five_sweet_berries_can"
+        },
+        {
+          "model": "lpsm_canned:block/five_sweet_berries_can",
+          "y": 90
+        },
+        {
+          "model": "lpsm_canned:block/five_sweet_berries_can",
+          "y": 180
+        },
+        {
+          "model": "lpsm_canned:block/five_sweet_berries_can",
+          "y": 270
+        }
+      ],
+      "cans=6": [
+        {
+          "model": "lpsm_canned:block/six_sweet_berries_can"
+        },
+        {
+          "model": "lpsm_canned:block/six_sweet_berries_can",
+          "y": 90
+        },
+        {
+          "model": "lpsm_canned:block/six_sweet_berries_can",
+          "y": 180
+        },
+        {
+          "model": "lpsm_canned:block/six_sweet_berries_can",
+          "y": 270
+        }
+      ],
+      "cans=7": [
+        {
+          "model": "lpsm_canned:block/seven_sweet_berries_can"
+        },
+        {
+          "model": "lpsm_canned:block/seven_sweet_berries_can",
+          "y": 90
+        },
+        {
+          "model": "lpsm_canned:block/seven_sweet_berries_can",
+          "y": 180
+        },
+        {
+          "model": "lpsm_canned:block/seven_sweet_berries_can",
+          "y": 270
+        }
+      ],
+      "cans=8": [
+        {
+          "model": "lpsm_canned:block/eight_sweet_berries_can"
+        },
+        {
+          "model": "lpsm_canned:block/eight_sweet_berries_can",
+          "y": 90
+        },
+        {
+          "model": "lpsm_canned:block/eight_sweet_berries_can",
+          "y": 180
+        },
+        {
+          "model": "lpsm_canned:block/eight_sweet_berries_can",
+          "y": 270
+        }
+      ]
+    }
+  }

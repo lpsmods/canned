@@ -1,0 +1,10 @@
+{
+  "type": "lpsm_canned:can_opener",
+  "ingredient": {
+    "item": "lpsm_canned:cookie_can"
+  },
+  "result": {
+    "id": "minecraft:cookie",
+    "count": 8
+  }
+}
